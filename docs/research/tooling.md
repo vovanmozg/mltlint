@@ -1,0 +1,3 @@
+# Tools
+
+fdupes, czkawka, custom?
