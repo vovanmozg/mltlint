@@ -1,0 +1,3 @@
+# Layout
+
+originals/ + unsorted/ + dups/
