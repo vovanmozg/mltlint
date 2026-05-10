@@ -1,3 +1,0 @@
-# burst photo grouping
-
-Later.
