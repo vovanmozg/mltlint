@@ -1,3 +1,0 @@
-# whatsapp compression dupes
-
-Later.
