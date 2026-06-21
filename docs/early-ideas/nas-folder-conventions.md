@@ -1,3 +1,0 @@
-# nas folder conventions
-
-Later.
