@@ -10,6 +10,10 @@ import (
 	"syscall"
 )
 
+// Version is the mltlint release version. It is the single source of truth:
+// emitted in the JSON report header and printed by `mltlint --version`.
+const Version = "1.2.0"
+
 // inodeInfo returns inode and device ID for a path using syscall.Stat_t.
 // Returns 0, 0 if the path doesn't exist or stat fails.
 func inodeInfo(path string) (uint64, uint64) {
@@ -39,7 +43,7 @@ func WriteJSON(w io.Writer, cfg Config, groups []*Group, stats Stats) error {
 		"description":   "mlt3 duplicate report",
 		"cwd":           cfg.Cwd,
 		"args":          cfg.Args,
-		"version":       "1.1.0",
+		"version":       Version,
 		"rev":           "",
 		"progress":      0,
 		"checksum_type": "phash-dct64",

@@ -12,8 +12,9 @@ When you change code (anything under `cmd/` or `internal/`), you MUST:
    - patch (x.y.**Z**) — bug fix, no behavior change
    - minor (x.**Y**.0) — new backward-compatible feature
    - major (**X**.0.0) — breaking change
-   The version string lives in [internal/report/json.go](internal/report/json.go)
-   (the `"version"` field of the report header). Update it, and create a matching
+   The version string lives in the `Version` constant in
+   [internal/report/json.go](internal/report/json.go) (single source of truth —
+   it feeds both the report header and `mltlint --version`). Update it, and create a matching
    annotated git tag `vX.Y.Z` (`git tag -a vX.Y.Z -m "..."`). Pushing the tag
    triggers the GitHub release workflow.
 

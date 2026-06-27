@@ -276,11 +276,16 @@ Command-line interface and orchestration.
 
 ## CLI.FLAGS
 
-mltlint accepts flags: --originals, --unsorted, --dups (required), --output, --cache, --workers, --debug (optional).
+mltlint accepts flags: --originals, --unsorted, --dups (required), --output, --cache, --workers, --debug, --version (optional).
 
 ## CLI.FLAGS.REQ
 
 If --originals, --unsorted, or --dups is missing, exit with error and usage.
+
+## CLI.VERSION
+
+`mltlint --version` prints "mltlint <version>" and exits 0, before the required-flags check.
+cmd/mltlint/e2e_test.go:TestE2E_Version
 
 ## CLI.PIPELINE
 

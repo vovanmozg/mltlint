@@ -54,7 +54,14 @@ func run() int {
 	flag.StringVar(&cfg.CachePath, "cache", defaultCachePath(), "Path to cache database")
 	flag.IntVar(&cfg.Workers, "workers", runtime.NumCPU(), "Number of parallel workers")
 	flag.BoolVar(&cfg.Debug, "debug", false, "Verbose logging to stderr")
+	var showVersion bool
+	flag.BoolVar(&showVersion, "version", false, "Print version and exit")
 	flag.Parse()
+
+	if showVersion {
+		fmt.Printf("mltlint %s\n", report.Version)
+		return 0
+	}
 
 	if cfg.Originals == "" || cfg.Unsorted == "" || cfg.Dups == "" {
 		fmt.Fprintln(os.Stderr, "mltlint: --originals, --unsorted, and --dups are required")

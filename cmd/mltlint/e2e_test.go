@@ -11,6 +11,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
+	"github.com/vp/mlt3/internal/report"
 )
 
 func buildBinary(t *testing.T) string {
@@ -239,4 +240,13 @@ func TestE2E_RotatedDuplicate(t *testing.T) {
 		}
 	}
 	require.True(t, foundDup, "rotated copy was not detected as a duplicate")
+}
+
+// CLI.VERSION — `mltlint --version` prints "mltlint <version>" and exits 0,
+// without requiring the otherwise-mandatory flags.
+func TestE2E_Version(t *testing.T) {
+	bin := buildBinary(t)
+	out, err := exec.Command(bin, "--version").CombinedOutput()
+	require.NoError(t, err)
+	require.Equal(t, "mltlint "+report.Version+"\n", string(out))
 }
