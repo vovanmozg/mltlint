@@ -1,3 +1,0 @@
-# rsync after dedupe
-
-Later.
