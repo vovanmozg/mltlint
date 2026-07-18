@@ -1,3 +1,3 @@
-# duplicates
+# mltlint
 
-Exact-hash prototype.
+WIP. Renamed from duplicates.

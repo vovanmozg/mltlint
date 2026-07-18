@@ -9,7 +9,7 @@ import (
 
 func main() {
 	if len(os.Args) < 3 {
-		fmt.Fprintln(os.Stderr, "usage: duplicates <originals> <unsorted>")
+		fmt.Fprintln(os.Stderr, "usage: mltlint <originals> <unsorted>")
 		os.Exit(2)
 	}
 	orig, err := scanner.Scan(os.Args[1])
