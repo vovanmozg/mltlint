@@ -12,7 +12,7 @@ import (
 
 // Version is the mltlint release version. It is the single source of truth:
 // emitted in the JSON report header and printed by `mltlint --version`.
-const Version = "1.0.0"
+const Version = "1.1.0"
 
 // inodeInfo returns inode and device ID for a path using syscall.Stat_t.
 // Returns 0, 0 if the path doesn't exist or stat fails.
