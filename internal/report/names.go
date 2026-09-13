@@ -1,3 +1,3 @@
 package report
 
-const ReportJSON = "duplicates.json"
+const ReportJSON = "mltlint.json"
