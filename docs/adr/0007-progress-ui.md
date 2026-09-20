@@ -1,3 +1,0 @@
-# progress-ui
-
-Accepted.

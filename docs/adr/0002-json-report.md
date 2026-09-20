@@ -1,3 +1,0 @@
-# json-report
-
-Accepted.

@@ -1,3 +1,0 @@
-# shell-mover
-
-Accepted.

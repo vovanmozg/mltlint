@@ -1,3 +1,0 @@
-# threshold-default
-
-Accepted.

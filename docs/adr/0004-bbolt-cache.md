@@ -1,3 +1,0 @@
-# bbolt-cache
-
-Accepted.
