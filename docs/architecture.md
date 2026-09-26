@@ -1,0 +1,3 @@
+# Architecture
+
+scan -> hash -> compare
