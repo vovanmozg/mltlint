@@ -1,3 +1,3 @@
 # Requirements
 
-- CLI flags
+- phash cache
