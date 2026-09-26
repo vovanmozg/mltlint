@@ -1,3 +1,0 @@
-# benches
-
-phash dominates.
