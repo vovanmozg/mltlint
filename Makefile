@@ -11,6 +11,3 @@ build:
 
 clean:
 	rm -rf bin/
-
-lint:
-	@echo no linter yet
