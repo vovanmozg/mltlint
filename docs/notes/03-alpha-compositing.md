@@ -1,0 +1,3 @@
+# alpha compositing
+
+Open question.
