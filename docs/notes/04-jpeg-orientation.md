@@ -1,0 +1,3 @@
+# jpeg orientation
+
+Open question.
