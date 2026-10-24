@@ -1,3 +1,0 @@
-# broken fixtures
-
-Open question.

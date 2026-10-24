@@ -1,3 +1,0 @@
-# signal abort
-
-Open question.

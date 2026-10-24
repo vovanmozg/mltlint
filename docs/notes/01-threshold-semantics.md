@@ -1,3 +1,0 @@
-# threshold semantics
-
-Open question.

@@ -1,3 +1,0 @@
-# beads hooks
-
-Open question.

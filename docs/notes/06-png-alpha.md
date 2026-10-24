@@ -1,3 +1,0 @@
-# png alpha
-
-Open question.

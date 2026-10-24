@@ -1,3 +1,0 @@
-# gif handling
-
-Open question.

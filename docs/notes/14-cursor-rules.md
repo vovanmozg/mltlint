@@ -1,3 +1,0 @@
-# cursor rules
-
-Open question.
