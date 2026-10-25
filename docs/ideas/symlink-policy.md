@@ -1,0 +1,3 @@
+# symlink policy
+
+Maybe later.
