@@ -1,3 +1,0 @@
-# parallel walk
-
-Maybe later.
