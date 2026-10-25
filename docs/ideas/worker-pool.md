@@ -1,3 +1,0 @@
-# worker pool
-
-Maybe later.
