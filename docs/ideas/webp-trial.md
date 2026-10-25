@@ -1,3 +1,0 @@
-# webp trial
-
-Maybe later.
