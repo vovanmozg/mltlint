@@ -1,3 +1,0 @@
-# hardlink policy
-
-Maybe later.
