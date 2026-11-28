@@ -1,3 +1,0 @@
-# bash completion
-
-Maybe later.
