@@ -1,3 +1,0 @@
-# zsh completion
-
-Maybe later.
