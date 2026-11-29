@@ -1,3 +1,0 @@
-# dockerized run
-
-Maybe later.
