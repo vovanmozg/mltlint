@@ -1,3 +1,0 @@
-# signed releases
-
-Maybe later.
