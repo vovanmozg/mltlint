@@ -1,3 +1,0 @@
-# sbom generation
-
-Maybe later.
