@@ -1,3 +1,0 @@
-# goreleaser config
-
-Maybe later.
