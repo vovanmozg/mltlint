@@ -1,0 +1,7 @@
+{
+  "ISSUE_TRACKER_NAME": "beads",
+  "GIT_WORKTREE_MODE": "per-ticket",
+  "WORKTREES_ROOT": "../mlt3_worktrees",
+  "DEFAULT_BRANCH": "main",
+  "TEST_REGRESS_COMMAND": "make test"
+}
