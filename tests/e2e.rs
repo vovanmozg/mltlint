@@ -778,12 +778,34 @@ fn video_off_by_default() {
 #[test]
 fn video_needs_ffmpeg() {
     let e = Env::new("video_noff");
-    let o = e.run_env(&["--video"], &[("MLTLINT_FFMPEG", "/nonexistent/ffmpeg")]);
+    // Both missing: failure must name ffmpeg first.
+    let o = e.run_env(
+        &["--video"],
+        &[
+            ("MLTLINT_FFMPEG", "/nonexistent/ffmpeg"),
+            ("MLTLINT_FFPROBE", "/nonexistent/ffprobe"),
+        ],
+    );
     assert_eq!(o.status.code(), Some(1));
-    assert!(stderr_of(&o).starts_with("mltlint: --video needs ffmpeg and ffprobe in PATH: ffmpeg: "), "{}", stderr_of(&o));
-    let o = e.run_env(&["--video"], &[("MLTLINT_FFPROBE", "/nonexistent/ffprobe")]);
+    assert!(
+        stderr_of(&o).starts_with("mltlint: --video needs ffmpeg and ffprobe in PATH: ffmpeg: "),
+        "{}",
+        stderr_of(&o)
+    );
+    // ffmpeg "present" (true -version succeeds), ffprobe missing — do not rely on PATH.
+    let o = e.run_env(
+        &["--video"],
+        &[
+            ("MLTLINT_FFMPEG", "true"),
+            ("MLTLINT_FFPROBE", "/nonexistent/ffprobe"),
+        ],
+    );
     assert_eq!(o.status.code(), Some(1));
-    assert!(stderr_of(&o).starts_with("mltlint: --video needs ffmpeg and ffprobe in PATH: ffprobe: "), "{}", stderr_of(&o));
+    assert!(
+        stderr_of(&o).starts_with("mltlint: --video needs ffmpeg and ffprobe in PATH: ffprobe: "),
+        "{}",
+        stderr_of(&o)
+    );
 }
 
 #[test]

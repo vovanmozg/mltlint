@@ -14,6 +14,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # ffmpeg/ffprobe: video e2e. musl-tools: static linux-amd64 link.
+      - name: Install deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg musl-tools
+
       - name: Run tests
         run: cargo test --release
 
