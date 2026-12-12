@@ -1,0 +1,57 @@
+[
+  {
+    "args": "mltlint --originals=/orig --unsorted=/unso --dups=/dups",
+    "checksum_type": "phash-dct64",
+    "cwd": "/work",
+    "description": "mlt3 duplicate report",
+    "progress": 0,
+    "rev": "",
+    "type": "header",
+    "version": "3.1.0"
+  },
+  {
+    "checksum": "aaa",
+    "depth": 2,
+    "disk_id": 0,
+    "id": 2319895426,
+    "inode": 0,
+    "is_original": true,
+    "mtime": 1700000000,
+    "path": "/orig/\u003ca\u0026b\u003e\"q\"\u0001\ufffd\u2028.jpg",
+    "progress": 100,
+    "size": 8000,
+    "twins": 2,
+    "type": "duplicate_file"
+  },
+  {
+    "checksum": "aaa",
+    "depth": 2,
+    "disk_id": 0,
+    "id": 3407318844,
+    "inode": 0,
+    "is_original": false,
+    "move_to": "/dups/doubtful/2023/photo.jpg",
+    "mtime": 1690000000,
+    "path": "/unso/2023/photo.jpg",
+    "progress": 100,
+    "similarity": {
+      "distance": 3,
+      "level": "doubtful",
+      "score": 0.67
+    },
+    "size": 8000,
+    "twins": 2,
+    "type": "duplicate_file"
+  },
+  {
+    "aborted": false,
+    "duplicate_sets": 1,
+    "duplicates": 1,
+    "ignored_files": 0,
+    "ignored_folders": 0,
+    "progress": 100,
+    "total_files": 10,
+    "total_lint_size": 8000,
+    "type": "footer"
+  }
+]

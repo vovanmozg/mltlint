@@ -1,0 +1,8 @@
+# Duplicate(s):
+    [0;32moriginal[0m '/orig/2023/photo.jpg'
+    [0;33msimilar [0m '/unso/2023/photo.jpg' (dist=0)
+
+[1;34m==>[0m Note: Please use the saved script below for moving, not the above output.
+[1;34m==>[0m In total [0;33m10[0m files, whereof [0;33m1[0m are duplicates in [0;33m1[0m groups.
+[1;34m==>[0m This equals [0;33m7.81 KB[0m of duplicates which could be moved.
+[1;34m==>[0m Scanning took in total [0;33m1.2s[0m.

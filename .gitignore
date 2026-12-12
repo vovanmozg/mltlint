@@ -7,3 +7,7 @@ bin/
 .beads-credential-key
 .beads/proxieddb/
 *.gate.lock*
+
+# Rust
+/target
+!tests/fixtures/*.db

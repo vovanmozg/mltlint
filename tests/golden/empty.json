@@ -1,0 +1,23 @@
+[
+  {
+    "args": "mltlint --originals=/orig --unsorted=/unso --dups=/dups",
+    "checksum_type": "phash-dct64",
+    "cwd": "/work",
+    "description": "mlt3 duplicate report",
+    "progress": 0,
+    "rev": "",
+    "type": "header",
+    "version": "3.1.0"
+  },
+  {
+    "aborted": false,
+    "duplicate_sets": 0,
+    "duplicates": 0,
+    "ignored_files": 0,
+    "ignored_folders": 0,
+    "progress": 100,
+    "total_files": 10,
+    "total_lint_size": 0,
+    "type": "footer"
+  }
+]

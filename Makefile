@@ -1,13 +1,14 @@
 .PHONY: test lint build clean
 
 test:
-	go test -race -cover ./...
+	cargo test --release
 
 lint:
-	golangci-lint run
+	cargo clippy --all-targets -- -D warnings
 
 build:
-	CGO_ENABLED=0 go build -o bin/mltlint ./cmd/mltlint
+	cargo build --release
+	mkdir -p bin && cp target/release/mltlint bin/mltlint
 
 clean:
-	rm -rf bin/
+	rm -rf bin/ target/

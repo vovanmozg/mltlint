@@ -9,23 +9,53 @@ permissions:
   contents: write
 
 jobs:
-  release:
+  linux:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-go@v5
-        with:
-          go-version-file: go.mod
-
       - name: Run tests
-        run: go test -race ./...
+        run: cargo test --release
+
+      # musl gives a single static binary, like the Go build with CGO_ENABLED=0.
+      - name: Build binary
+        run: |
+          rustup target add x86_64-unknown-linux-musl
+          cargo build --release --target x86_64-unknown-linux-musl
+          cp target/x86_64-unknown-linux-musl/release/mltlint mltlint-linux-amd64
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux
+          path: mltlint-linux-amd64
+
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
 
       - name: Build binaries
         run: |
-          GOOS=linux  GOARCH=amd64 CGO_ENABLED=0 go build -o mltlint-linux-amd64  ./cmd/mltlint
-          GOOS=darwin GOARCH=amd64 CGO_ENABLED=0 go build -o mltlint-darwin-amd64 ./cmd/mltlint
-          GOOS=darwin GOARCH=arm64 CGO_ENABLED=0 go build -o mltlint-darwin-arm64 ./cmd/mltlint
+          rustup target add x86_64-apple-darwin aarch64-apple-darwin
+          cargo build --release --target x86_64-apple-darwin
+          cargo build --release --target aarch64-apple-darwin
+          cp target/x86_64-apple-darwin/release/mltlint mltlint-darwin-amd64
+          cp target/aarch64-apple-darwin/release/mltlint mltlint-darwin-arm64
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos
+          path: |
+            mltlint-darwin-amd64
+            mltlint-darwin-arm64
+
+  release:
+    needs: [linux, macos]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
 
       - name: Create release
         uses: softprops/action-gh-release@v2

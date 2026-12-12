@@ -2,7 +2,7 @@
 name: release
 description: Tag and push a new release to trigger GitHub Actions build
 argument-hint: "<version, e.g. v1.0.0>"
-allowed-tools: Bash(git:*), Bash(go:*), Bash(gh:*)
+allowed-tools: Bash(git:*), Bash(cargo:*), Bash(gh:*)
 ---
 
 # Release
@@ -16,7 +16,7 @@ Create a git tag and push it to trigger the GitHub Actions release workflow.
 2. **Check preconditions:**
    - `git status` is clean (no uncommitted changes)
    - Tag does not already exist (`git tag -l <version>`)
-   - Tests pass (`go test ./...`)
+   - Tests pass (`cargo test --release`)
 
 3. **Show what will happen:**
    - Version: the tag
